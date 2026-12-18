@@ -12,3 +12,8 @@ test-results/
 playwright-report/
 
 DEMO_GUIDE.md
+
+.netlify/
+
+.agents/skills/netlify-*/
+.codex/config.toml

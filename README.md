@@ -66,3 +66,7 @@ Do not publish fictional event markup. For an approved site, begin with an Organ
 ```json
 {"@context":"https://schema.org","@type":"Organization","name":"EyeKhanic Eats","sameAs":["https://www.instagram.com/eyekhanic.eats/"]}
 ```
+
+## Netlify
+
+The dedicated Netlify project uses the Next.js adapter, Node 22 and the settings in `netlify.toml`. Run `npx netlify-cli status` to verify the linked project before a manual production deploy. If you clone this repo, link with `npx netlify-cli link --name eyekhanic-eats`. Publish with `npx netlify-cli deploy --prod`. Keep local Netlify state and agent settings out of Git. Manual deployments do not configure Git-based continuous delivery.
