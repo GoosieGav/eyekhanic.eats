@@ -5,11 +5,11 @@ import "./globals.css";
 const display = localFont({
   src: [
     {
-      path: "../node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-normal.woff2",
+      path: "../node_modules/@fontsource-variable/fraunces/files/fraunces-latin-standard-normal.woff2",
       weight: "100 900",
     },
     {
-      path: "../node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-italic.woff2",
+      path: "../node_modules/@fontsource-variable/fraunces/files/fraunces-latin-standard-italic.woff2",
       style: "italic",
       weight: "100 900",
     },
@@ -17,7 +17,7 @@ const display = localFont({
   variable: "--display",
 });
 const sans = localFont({
-  src: "../node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-standard-normal.woff2",
+  src: "../node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2",
   weight: "100 900",
   variable: "--sans",
 });
