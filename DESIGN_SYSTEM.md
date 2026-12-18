@@ -33,3 +33,7 @@ Choose the printed invitation. Carry the games idea into the potluck, the photo 
 - 4px base. 8–16px related gaps, 24–40px groups, 64–112px sections. A two-column opening, 6% gutters, constrained central measure and single-column phone reading order.
 - Fine ink rules, rounded action ends, 10–18px corners elsewhere. Reserve depth for overlays. Square to portrait imagery, wide landscape for rows. Stroke icons at 18–24px.
 - Visible keyboard rings, pressed controls contract, hover only on precise pointers. Short ease-out transitions. Native reduced motion overrides. Solid input outlines and text errors. Host views favor legible tables and counts.
+
+## Responsive behavior
+
+At 1100px gutters tighten. At 960px links collapse to a keyboard-accessible menu. From 700px down, the homepage flows in a single column, discovery filters collapse and the RSVP controls stay within thumb reach. At 370px the saved link moves into the menu. At 320px the secondary story action drops its arrow to keep both actions together.
