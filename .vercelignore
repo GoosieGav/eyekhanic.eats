@@ -4,3 +4,6 @@ tests
 docs
 test-results
 playwright-report
+
+*.md
+.git
