@@ -1,0 +1,347 @@
+.opening .invite h1 {
+  font-size: min(6.5vw, 99px);
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+}
+.invite h1 em {
+  font-size: 0.89em;
+}
+.opening .invite p {
+  max-width: min(90%, 27em);
+  line-height: 1.55;
+}
+.opening .actions {
+  gap: clamp(24px, 2.6vw, 44px);
+}
+.peekInside,
+.peekInside > span,
+.albumControls {
+  display: flex;
+  align-items: center;
+}
+.peekInside {
+  gap: 13px;
+  font-size: 15px;
+  font-weight: 640;
+  letter-spacing: -0.02em;
+}
+.peekInside > span {
+  gap: 4px;
+}
+.miniatures span {
+  position: relative;
+  display: block;
+  width: 42px;
+  aspect-ratio: 0.84;
+  background: white;
+  transform: rotate(-10deg);
+  box-shadow: 0 2px 4px #32190030;
+  transition: transform var(--speed);
+  border: 3px solid white;
+  border-bottom-width: 6px;
+}
+.miniatures span + span {
+  margin-left: -23px;
+  transform: rotate(1deg);
+}
+.miniatures span:last-child {
+  transform: rotate(11deg);
+}
+.miniatures img {
+  object-fit: cover;
+}
+.peekInside:hover {
+  color: var(--red);
+}
+.peekInside:hover .miniatures span:first-child {
+  transform: translateX(-4px) rotate(-18deg);
+}
+.peekInside:hover .miniatures span:last-child {
+  transform: translateX(4px) rotate(18deg);
+}
+.album {
+  background: #143c3a url(/art/grain.svg);
+  color: var(--paper);
+  padding-block: clamp(70px, 7.5vw, 120px);
+}
+.albumGrid {
+  display: grid;
+  grid-template-columns: 48% 43%;
+  grid-template-rows: 1fr auto;
+  column-gap: 9%;
+  row-gap: 24px;
+  align-items: center;
+}
+.albumCopy {
+  grid-column: 2;
+  align-self: end;
+}
+.albumCopy h2 {
+  margin: 19px 0;
+}
+.albumCopy .eyebrow,
+.albumCopy .textlink {
+  color: #ffd490;
+}
+.albumCopy .textlink {
+  margin-top: 15px;
+}
+.album :focus-visible {
+  outline-color: var(--gold);
+}
+.albumControls {
+  gap: 18px;
+  font:
+    600 14px "Courier New",
+    monospace;
+  align-self: start;
+}
+.albumControls button {
+  border: 1px solid #fffc;
+  border-radius: 50%;
+  transition:
+    color var(--speed),
+    background var(--speed);
+}
+.albumControls button:hover {
+  color: var(--ink);
+  background: var(--paper);
+}
+.frame {
+  grid-row: 1/3;
+  grid-column: 1;
+  position: relative;
+  padding: 12px;
+  background: #fff9ed;
+  box-shadow: 0 9px 24px #0003;
+  transform: rotate(-3deg);
+  margin: 0 2% 0 3%;
+}
+.frame:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #b7542f url(/art/grain.svg);
+  transform: rotate(7deg);
+  z-index: -1;
+  border: 5px solid #f7e6c7;
+}
+.frame:after {
+  content: "";
+  position: absolute;
+  width: 24%;
+  height: 9%;
+  background: #e8cd96ce url(/art/grain.svg);
+  left: 36%;
+  top: -4%;
+  transform: rotate(5deg);
+  clip-path: polygon(
+    0 0,
+    99% 0,
+    98% 25%,
+    100% 43%,
+    99% 68%,
+    100% 100%,
+    1% 100%,
+    2% 76%,
+    0 62%,
+    1% 37%
+  );
+}
+.frame .print {
+  border-radius: 0;
+  aspect-ratio: 1.42;
+  outline: 12px solid #fff9ed;
+}
+.visit {
+  display: grid;
+  grid-template-columns: 36% 55%;
+  gap: 9%;
+  padding-block: clamp(60px, 7vw, 116px);
+}
+.visit h2 {
+  margin-top: 18px;
+}
+.question {
+  border-top: 1px solid var(--rule);
+}
+.question:last-child {
+  border-bottom: 1px solid var(--rule);
+}
+.question button {
+  padding: 24px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+  width: 100%;
+  font: 650 clamp(18px, 1.45vw, 22px)/1.32 var(--sans);
+  text-align: left;
+  letter-spacing: -0.025em;
+}
+.question button svg {
+  transition: transform var(--speed);
+}
+.question button[aria-expanded="true"] svg {
+  transform: rotate(45deg);
+  color: var(--red);
+}
+.question p {
+  margin-bottom: 24px;
+  font-size: 17px;
+  max-width: 95%;
+}
+.goods {
+  background: var(--aged) url(/art/grain.svg);
+  padding-block: clamp(50px, 5vw, 86px);
+}
+.goodsArt {
+  display: grid;
+  grid-template-columns: 1.42fr 1fr 1fr;
+  gap: 1.6vw;
+}
+.goodsArt button {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  min-width: 0;
+}
+.goodsArt button:last-child {
+  aspect-ratio: 1;
+}
+.goodsArt button:first-child img {
+  object-position: center 83%;
+}
+.goodsArt img {
+  object-fit: cover;
+  transition: transform 0.38s ease;
+}
+.goodsArt button:hover .peek {
+  background: var(--ink);
+  color: var(--paper);
+}
+.goodsArt button:hover img {
+  transform: scale(1.035);
+}
+@media (max-width: 1150px) {
+  .opening .actions {
+    gap: 23px;
+  }
+  .miniatures span {
+    width: 34px;
+  }
+  .miniatures span + span {
+    margin-left: -19px;
+  }
+  .peekInside {
+    font-size: 14px;
+  }
+}
+@media (min-width: 801px) and (max-width: 970px) {
+  .opening .miniatures {
+    display: none;
+  }
+  .opening .invite h1 {
+    font-size: 6.7vw;
+  }
+  .albumGrid {
+    grid-template-columns: 45% 48%;
+    column-gap: 7%;
+  }
+}
+@media (max-width: 800px) {
+  .opening .invite h1 {
+    font-size: min(11.95vw, 79px);
+  }
+  .opening .invite p {
+    max-width: 27em;
+  }
+  .albumGrid,
+  .visit {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+  .albumCopy,
+  .albumControls {
+    align-self: stretch;
+  }
+  .albumControls {
+    justify-content: center;
+  }
+  .frame {
+    order: -1;
+    width: min(91%, 500px);
+    margin-bottom: 12px;
+  }
+  .visit h2 {
+    margin-top: 10px;
+  }
+  .goodsArt {
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+  .goodsArt button:first-child {
+    grid-column: 1/-1;
+    aspect-ratio: 1.52;
+  }
+}
+@media (max-width: 540px) {
+  .opening .invite h1 {
+    font-size: 12.4vw;
+  }
+  .opening .actions {
+    gap: 16px;
+  }
+  .opening .btn {
+    font-size: 14px;
+    padding-inline: 15px;
+    gap: 7px;
+  }
+  .opening .miniatures {
+    display: none;
+  }
+  .opening .peekInside {
+    font-size: 14px;
+  }
+  .opening .peekInside > span:last-child {
+    border-bottom: 1px solid currentColor;
+    padding-block: 6px;
+  }
+  .question p {
+    font-size: 16px;
+  }
+  .question button {
+    padding: 19px 0;
+  }
+}
+@media (max-width: 380px) {
+  .opening .actions {
+    gap: 10px;
+  }
+  .opening .peekInside,
+  .opening .btn {
+    font-size: 13px;
+  }
+  .opening .btn {
+    padding-inline: 12px;
+  }
+}
+.question a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.question a:hover {
+  color: var(--red);
+}
+@media (max-width: 370px) {
+  .peekInside svg {
+    display: none;
+  }
+  .opening .btn {
+    padding-inline: 11px;
+  }
+  .opening .btn svg {
+    width: 15px;
+  }
+}

@@ -13,3 +13,7 @@ Home > Gatherings > individual gathering > local RSVP > change or cancel. Each g
 
 ## Before launch
 Replace demonstration dates, neighborhoods and attendance details with approved listings. Confirm artist credits, print rights, photography and product samples. Get sizes, inventory, pricing, fulfillment and return terms approved. Choose an RSVP provider, capacity rules and privacy policy. Use a hosted checkout with server-side inventory and payment confirmation. Confirm social links and the final domain. Keep the preview out of indexes.
+
+## Homepage details
+
+The skyline introduces the collective. Use neighborhood names and specific activities in the invitation. The thumbnail link goes to a manually controlled album of four short stories. Keep captions tied to each image, avoid automatic rotation, and replace the illustrative scenes with approved event photographs when available. The first-visit section answers practical questions inline. The three merchandise images open the same product details as the shop.

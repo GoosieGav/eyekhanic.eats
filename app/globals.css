@@ -284,7 +284,6 @@ nav a:hover:after {
   line-height: 0.99;
   letter-spacing: -0.041em;
   margin: clamp(21px, 1.8vw, 30px) 0 24px;
-  white-space: nowrap;
 }
 .invite p {
   max-width: min(90%, 26em);
@@ -434,10 +433,6 @@ nav a:hover:after {
 .note {
   margin-top: 26px;
 }
-.spot {
-  background: var(--aged) url(/art/grain.svg);
-  padding-block: 80px;
-}
 .pair {
   display: grid;
   align-items: center;
@@ -451,15 +446,6 @@ nav a:hover:after {
 }
 .pair h2 {
   margin-top: 10px;
-}
-.feature {
-  padding-block: 90px;
-}
-.feature .print {
-  aspect-ratio: 1.4;
-}
-.feature .btn {
-  margin-top: 29px;
 }
 footer {
   background: var(--ink) url(/art/grain.svg);
@@ -858,16 +844,8 @@ legend {
   .photo {
     border-radius: 10px;
   }
-  .spot,
-  .feature,
   .centered {
     padding-block: 55px;
-  }
-  .feature .print {
-    order: -1;
-  }
-  .feature h2 {
-    margin-top: 0;
   }
   .inner,
   .listings {

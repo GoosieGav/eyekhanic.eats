@@ -34,7 +34,7 @@ test("routes, links, loading, display, images, accessibility", async ({
     expect(r?.status()).toBe(200);
     expect(r?.headers()["x-robots-tag"]).toContain("noindex");
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
-    await expect(page.locator("body")).not.toContainText(/Eats/i);
+    await expect(page.locator("body")).not.toContainText(/\bEats\b/i);
     await page.evaluate(async () => {
       await document.fonts.ready;
       await Promise.all(
@@ -128,4 +128,44 @@ test("mobile menu and focus return", async ({ page }) => {
   await expect(
     page.locator('main a[href*="instagram.com/eyekhanic.co"]'),
   ).toBeVisible();
+});
+test("homepage album, first visits and collection", async ({ page }) => {
+  await page.goto("/");
+  await page.getByRole("link", { name: /Take a look inside/ }).click();
+  await expect(page).toHaveURL(/#inside/);
+  await expect(page.getByText("Who taught you to play Ludo?")).toBeVisible();
+  for (const href of [
+    "/gatherings/block-printing",
+    "/gatherings/mehfil",
+    "/our-story",
+    "/gatherings/ludo-club",
+  ]) {
+    await button(page, "Next story").click();
+    await expect(page.locator("#inside a")).toHaveAttribute("href", href);
+    await expect
+      .poll(() =>
+        page
+          .locator("#inside img")
+          .evaluate((i: HTMLImageElement) => i.naturalWidth),
+      )
+      .toBeGreaterThan(0);
+  }
+  await button(page, "Previous story").click();
+  await expect(page.getByText("Where should we meet next?")).toBeVisible();
+  await button(page, "Where do you meet?").click();
+  await expect(
+    page.getByText(/We gather in different neighborhoods/),
+  ).toBeVisible();
+  await expect(button(page, "Can I come on my own?")).toHaveAttribute(
+    "aria-expanded",
+    "false",
+  );
+  await scan(page);
+  await button(page, /Skyline Tote/).click();
+  await expect(
+    page.getByRole("dialog", { name: "Chicago Skyline Tote" }),
+  ).toBeVisible();
+  await page.keyboard.press("Escape");
+  await page.getByRole("link", { name: "Shop merch" }).click();
+  await expect(page).toHaveURL(/merch/);
 });

@@ -13,7 +13,7 @@ export default function Story() {
             Our story
           </div>
           <h1>
-            Rooted in <em>Chicago.</em>
+            How we found <em>each other</em>
           </h1>
           <p>
             EyeKhanic began with people sharing a meal. What stayed with us were
@@ -39,8 +39,8 @@ export default function Story() {
       <section className="wrap centered">
         <h2>There’s room for you.</h2>
         <p>
-          New to the city? Come to a gathering. Have a space, a skill, or an
-          idea you’d like to share? Send us a message on Instagram.
+          If you’re new to Chicago, come to a gathering. Have a space, a skill,
+          or an idea you’d like to share? Send us a message on Instagram.
         </p>
         <div className="actions">
           <Link className="btn" href="/gatherings">

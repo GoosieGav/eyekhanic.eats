@@ -384,7 +384,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
     </Context.Provider>
   );
 }
-export function Shop() {
+export function Shop({ showcase = false }: { showcase?: boolean }) {
   const [active, select] = useState<Product | null>(null);
   const [size, choose] = useState("");
   const [quantity, set] = useState(1);
@@ -396,7 +396,7 @@ export function Shop() {
   const valid = active && (!active.sizes.length || size) && max > 0;
   return (
     <>
-      <div className="posters shop">
+      <div className={showcase ? "goodsArt" : "posters shop"}>
         {products.map((p) => (
           <button
             key={p.id}
@@ -410,21 +410,36 @@ export function Shop() {
               set(1);
             }}
           >
-            <div className="photo">
-              <Art
-                id={p.id}
-                alt={p.name + " in " + p.color}
-                eager={p.id === "tote"}
-              />
-              <span className="peek">
-                <Plus size={21} />
-              </span>
-            </div>
-            <div className="between">
-              <h2>{p.name}</h2>
-              <b>${p.price}</b>
-            </div>
-            <p>{p.color}</p>
+            {showcase ? (
+              <>
+                <Art
+                  id={p.id === "tote" ? "carry" : p.id}
+                  alt={p.name}
+                  sizes="(max-width:800px) 90vw, 550px"
+                />
+                <span className="peek">
+                  <Plus size={21} />
+                </span>
+              </>
+            ) : (
+              <>
+                <div className="photo">
+                  <Art
+                    id={p.id}
+                    alt={p.name + " in " + p.color}
+                    eager={p.id === "tote"}
+                  />
+                  <span className="peek">
+                    <Plus size={21} />
+                  </span>
+                </div>
+                <div className="between">
+                  <h2>{p.name}</h2>
+                  <b>${p.price}</b>
+                </div>
+                <p>{p.color}</p>
+              </>
+            )}
           </button>
         ))}
       </div>
