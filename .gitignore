@@ -17,3 +17,6 @@ DEMO_GUIDE.md
 
 .agents/skills/netlify-*/
 .codex/config.toml
+
+# Local client review materials
+output/
